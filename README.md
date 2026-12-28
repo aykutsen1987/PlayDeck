@@ -35,7 +35,7 @@ PlayDeck, web oyun sitelerini ve doğrudan tarayıcı oyunlarını tek yerde top
 - 💾 Ayarları dosyaya **yedekle / geri yükle**
 - 🌍 Türkçe ve İngilizce
 
-### 🆕 v1.3.0 yenilikleri
+### 🆕 v1.4.0 yenilikleri
 - **3 yeni oyun:** ROOST (ralli), Bike NYC (bisiklet) ve AEGIS (uçuş / aksiyon).
 - **1 yeni platform:** Spawn.
 - Doğrudan oyun 24'ten **27**'ye, platform 25'ten **26**'ya çıktı.
@@ -50,7 +50,7 @@ PlayDeck, web oyun sitelerini ve doğrudan tarayıcı oyunlarını tek yerde top
 Ayarlarda A/B/X/Y yerine ✕ ○ □ △ görünür. Bir oyun kendi atamasını tanımlamışsa o geçerlidir.
 
 ### ➕ Eklenen oyunlar
-**v1.3.0 (28 Aralık 2026)**
+**v1.4.0 (28 Aralık 2026)**
 - **ROOST** (`app.usecrayon.ai/play/roost`): yağmurlu ormanda ralli; dokunmatik ve gamepad destekler. İlerlemeyi kaydetmek için Crayon hesabı gerekir.
 - **Bike NYC** (`bikenyc.netlify.app`): 3D Manhattan'da bisiklet. Masaüstü için önerilir; sanal tuşlarla açılır.
 - **AEGIS** (`aegis.mnimiy.com`): açık kaynak, resmî olmayan hayran yapımı uçuş oyunu. WebGL 2 ister, yaklaşık 20 MB; sanal tuşlarla açılır.
@@ -91,7 +91,7 @@ PlayDeck is a game hub that gathers web game portals and direct browser games in
 - 💾 **Backup / restore** settings to a file
 - 🌍 Turkish and English
 
-### 🆕 What's new in v1.3.0
+### 🆕 What's new in v1.4.0
 - **3 new games:** ROOST (rally), Bike NYC (cycling) and AEGIS (flight / action).
 - **1 new platform:** Spawn.
 - Direct games grew from 24 to **27**, platforms from 25 to **26**.
@@ -106,7 +106,7 @@ PlayDeck is a game hub that gathers web game portals and direct browser games in
 Settings show ✕ ○ □ △ instead of A/B/X/Y. A game's own mapping takes priority.
 
 ### ➕ Games added
-**v1.3.0 (28 December 2026)**
+**v1.4.0 (28 December 2026)**
 - **ROOST** (`app.usecrayon.ai/play/roost`): rally in a rainy forest; touch and gamepad. Saving progress needs a Crayon account.
 - **Bike NYC** (`bikenyc.netlify.app`): cycling in 3D Manhattan. Best on desktop; opens with on-screen keys.
 - **AEGIS** (`aegis.mnimiy.com`): open-source, unofficial fan-made flight game. Needs WebGL 2, about 20 MB; opens with on-screen keys.
@@ -142,8 +142,8 @@ Kotlin · Compose M3 · MVVM · DataStore · Coil. Paket: `com.playdeck.app`
 4. Repo: `aykutsen1987/PlayDeck`.
 
 **Sürüm yayınlama (uygulama içi güncelleme)**
-1. `versionCode` +1 (Android buna bakar), `versionName` yükselt (örn. 1.3.0). Aynı keystore ile imzala, paket adı değişmesin.
-2. GitHub > Releases > yeni sürüm: etiket `v1.3.0` (versionName ile aynı), APK'yı **`PlayDeck.apk`** adıyla ekle. Açıklama kutusu diyalogda "yenilikler" olarak görünür.
+1. `versionCode` +1 (Android buna bakar), `versionName` yükselt (örn. 1.4.0). Aynı keystore ile imzala, paket adı değişmesin.
+2. GitHub > Releases > yeni sürüm: etiket `v1.4.0` (versionName ile aynı), APK'yı **`PlayDeck.apk`** adıyla ekle. Açıklama kutusu diyalogda "yenilikler" olarak görünür.
 3. Uygulama açılışta son release'e bakar; etiket kurulu sürümden büyükse güncelleme diyaloğu çıkar. Play Store ve GitHub APK'sı farklı imzalıdır, birbirini güncelleyemez.
 
 **Oyun / platform ekleme** — `app/src/main/assets/catalog_fallback.json` (ve uzak `catalog.json`) > `items`
@@ -180,6 +180,6 @@ Kotlin · Compose M3 · MVVM · DataStore · Coil. Package: `com.playdeck.app`
 
 <div align="center">
 
-Made with ❤️ · PlayDeck v1.3.0
+Made with ❤️ · PlayDeck v1.4.0
 
 </div>
