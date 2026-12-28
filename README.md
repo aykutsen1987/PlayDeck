@@ -27,7 +27,7 @@ PlayDeck, web oyun sitelerini ve doğrudan tarayıcı oyunlarını tek yerde top
 4. Güncellemeler uygulama içinden gelir: yeni sürüm çıkınca "Yeni sürüm var" diyaloğu açılır, **İndir**'e basman yeterli. Ayarların ve verilerin korunur.
 
 ### ✨ Özellikler
-- 🌐 **25 web platformu** (CrazyGames, Quenq, itch.io, Poki, Y8, Newgrounds…) ve **24 doğrudan oyun** (Krunker, Shell Shockers, Smash Karts, NFS projeleri…)
+- 🌐 **26 web platformu** (CrazyGames, Quenq, itch.io, Poki, Y8, Newgrounds…) ve **27 doğrudan oyun** (Krunker, Shell Shockers, Smash Karts, NFS projeleri…)
 - 🕹️ **Kontrol sana göre:** gamepad, ekranda sanal tuşlar veya dokunmatik. Tuşları ata, taşı, boyutlandır; 3 kontrol şablonu kaydet. Güncellemeler kontrollerini değiştirmez.
 - 🚗 **Oyuna özel ek tuşlar** (örn. GTA III sürüş ve harita düğmeleri)
 - 🕘 **Son oynananlar** (en yeni solda), ⭐ **favoriler** (karta uzun bas) ve 🔎 arama
@@ -35,11 +35,10 @@ PlayDeck, web oyun sitelerini ve doğrudan tarayıcı oyunlarını tek yerde top
 - 💾 Ayarları dosyaya **yedekle / geri yükle**
 - 🌍 Türkçe ve İngilizce
 
-### 🆕 v1.2.0 yenilikleri
-- **5 yeni oyun:** LibreCorsa, Browser GP, STRADA — Passo Sera, Meridian — Kitano Drive (araba / yarış) ve Swingverse (aksiyon). Hepsi ücretsiz, hesapsız.
-- Doğrudan oyun sayısı 19'dan **24**'e çıktı.
-- Yeni oyunlar kendi dokunmatik kontrolünü getirdiği için profil “dokunmatik” gelir; istersen ayarlardan sanal tuş veya kola geçebilirsin.
-- Önceki sürümden (v1.1.0): yenilenen sanal tuşlar, otomatik koşma, belirgin basılı tuşlar, ✕ ○ □ △ yazımı ve VIPER 11.
+### 🆕 v1.3.0 yenilikleri
+- **3 yeni oyun:** ROOST (ralli), Bike NYC (bisiklet) ve AEGIS (uçuş / aksiyon).
+- **1 yeni platform:** Spawn.
+- Doğrudan oyun 24'ten **27**'ye, platform 25'ten **26**'ya çıktı.
 
 ### 🎮 Sanal tuşlar ve koşma
 - Solda L2/L1, yön tuşları ve joystick; sağda R2/R1, kamera joystick’i ve △ ○ ✕ □; ortada Select ve Start.
@@ -51,6 +50,12 @@ PlayDeck, web oyun sitelerini ve doğrudan tarayıcı oyunlarını tek yerde top
 Ayarlarda A/B/X/Y yerine ✕ ○ □ △ görünür. Bir oyun kendi atamasını tanımlamışsa o geçerlidir.
 
 ### ➕ Eklenen oyunlar
+**v1.3.0 (28 Aralık 2026)**
+- **ROOST** (`app.usecrayon.ai/play/roost`): yağmurlu ormanda ralli; dokunmatik ve gamepad destekler. İlerlemeyi kaydetmek için Crayon hesabı gerekir.
+- **Bike NYC** (`bikenyc.netlify.app`): 3D Manhattan'da bisiklet. Masaüstü için önerilir; sanal tuşlarla açılır.
+- **AEGIS** (`aegis.mnimiy.com`): açık kaynak, resmî olmayan hayran yapımı uçuş oyunu. WebGL 2 ister, yaklaşık 20 MB; sanal tuşlarla açılır.
+- **Spawn** (`spawn.co`, platform): kullanıcı yapımı oyunlar; bazıları silahlı şiddet içerir.
+
 **v1.2.0 (20 Aralık 2026)** — hepsi ücretsiz, hesapsız, kendi dokunmatik kontrolüyle gelir:
 - **LibreCorsa** (`librecorsa.org/play`): açık kaynak simülasyon yarışı (F1 tipi araçlar, GT3, kart). Araba / Yarış.
 - **Browser GP** (`browsergp.com`): 3D F1 tarzı yarış, çok oyunculu. Resmî F1 ürünü değildir. Araba / Yarış.
@@ -78,7 +83,7 @@ PlayDeck is a game hub that gathers web game portals and direct browser games in
 4. Updates arrive inside the app: when a new version is out, a "New version available" dialog appears, just tap **Download**. Your settings and data are kept.
 
 ### ✨ Features
-- 🌐 **25 web platforms** (CrazyGames, Quenq, itch.io, Poki, Y8, Newgrounds…) and **24 direct games** (Krunker, Shell Shockers, Smash Karts, NFS projects…)
+- 🌐 **26 web platforms** (CrazyGames, Quenq, itch.io, Poki, Y8, Newgrounds…) and **27 direct games** (Krunker, Shell Shockers, Smash Karts, NFS projects…)
 - 🕹️ **Controls your way:** gamepad, on-screen keys or touch. Assign, move and resize keys; save 3 control presets. Updates never change your controls.
 - 🚗 **Game-specific extra keys** (e.g. GTA III steering and map buttons)
 - 🕘 **Recently played** (newest on the left), ⭐ **favorites** (long-press a card) and 🔎 search
@@ -86,11 +91,10 @@ PlayDeck is a game hub that gathers web game portals and direct browser games in
 - 💾 **Backup / restore** settings to a file
 - 🌍 Turkish and English
 
-### 🆕 What's new in v1.2.0
-- **5 new games:** LibreCorsa, Browser GP, STRADA — Passo Sera, Meridian — Kitano Drive (racing) and Swingverse (action). All free, no account.
-- Direct games grew from 19 to **24**.
-- The new games ship their own touch controls, so the profile defaults to “touch”; switch to on-screen keys or a gamepad in settings if you prefer.
-- Carried over from v1.1.0: new on-screen controls, auto-sprint, clearer pressed keys, ✕ ○ □ △ labels and VIPER 11.
+### 🆕 What's new in v1.3.0
+- **3 new games:** ROOST (rally), Bike NYC (cycling) and AEGIS (flight / action).
+- **1 new platform:** Spawn.
+- Direct games grew from 24 to **27**, platforms from 25 to **26**.
 
 ### 🎮 On-screen controls and sprint
 - Left: L2/L1, D-pad and stick; right: R2/R1, camera stick and △ ○ ✕ □; center: Select and Start.
@@ -102,6 +106,12 @@ PlayDeck is a game hub that gathers web game portals and direct browser games in
 Settings show ✕ ○ □ △ instead of A/B/X/Y. A game's own mapping takes priority.
 
 ### ➕ Games added
+**v1.3.0 (28 December 2026)**
+- **ROOST** (`app.usecrayon.ai/play/roost`): rally in a rainy forest; touch and gamepad. Saving progress needs a Crayon account.
+- **Bike NYC** (`bikenyc.netlify.app`): cycling in 3D Manhattan. Best on desktop; opens with on-screen keys.
+- **AEGIS** (`aegis.mnimiy.com`): open-source, unofficial fan-made flight game. Needs WebGL 2, about 20 MB; opens with on-screen keys.
+- **Spawn** (`spawn.co`, platform): user-made games; some contain gun violence.
+
 **v1.2.0 (20 December 2026)** — all free, no account, with their own touch controls:
 - **LibreCorsa** (`librecorsa.org/play`): open-source sim racing (open-wheelers, GT3, karts). Racing.
 - **Browser GP** (`browsergp.com`): 3D F1-style racing with online multiplayer. Not an official F1 product. Racing.
@@ -132,8 +142,8 @@ Kotlin · Compose M3 · MVVM · DataStore · Coil. Paket: `com.playdeck.app`
 4. Repo: `aykutsen1987/PlayDeck`.
 
 **Sürüm yayınlama (uygulama içi güncelleme)**
-1. `versionCode` +1 (Android buna bakar), `versionName` yükselt (örn. 1.2.0). Aynı keystore ile imzala, paket adı değişmesin.
-2. GitHub > Releases > yeni sürüm: etiket `v1.2.0` (versionName ile aynı), APK'yı **`PlayDeck.apk`** adıyla ekle. Açıklama kutusu diyalogda "yenilikler" olarak görünür.
+1. `versionCode` +1 (Android buna bakar), `versionName` yükselt (örn. 1.3.0). Aynı keystore ile imzala, paket adı değişmesin.
+2. GitHub > Releases > yeni sürüm: etiket `v1.3.0` (versionName ile aynı), APK'yı **`PlayDeck.apk`** adıyla ekle. Açıklama kutusu diyalogda "yenilikler" olarak görünür.
 3. Uygulama açılışta son release'e bakar; etiket kurulu sürümden büyükse güncelleme diyaloğu çıkar. Play Store ve GitHub APK'sı farklı imzalıdır, birbirini güncelleyemez.
 
 **Oyun / platform ekleme** — `app/src/main/assets/catalog_fallback.json` (ve uzak `catalog.json`) > `items`
@@ -170,6 +180,6 @@ Kotlin · Compose M3 · MVVM · DataStore · Coil. Package: `com.playdeck.app`
 
 <div align="center">
 
-Made with ❤️ · PlayDeck v1.2.0
+Made with ❤️ · PlayDeck v1.3.0
 
 </div>
